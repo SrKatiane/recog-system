@@ -11,7 +11,6 @@ Este repositório é um ecossistema completo e modular para o desenvolvimento de
 
 ## 📋 Visão Geral do Projeto
 
-Diferente de sistemas estáticos, este projeto oferece um pipeline de ponta a ponta:
 1.  **Captura de Dados**: Ferramentas para gerar seu próprio dataset com precisão milimétrica.
 2.  **Inteligência**: Treinamento de modelos que entendem gestos específicos do seu domínio.
 3.  **Inferência**: Execução em tempo real com baixa latência e alta confiança.
@@ -20,7 +19,7 @@ Diferente de sistemas estáticos, este projeto oferece um pipeline de ponta a po
 
 ## 🛠️ Stack Tecnológica
 
-O projeto utiliza o que há de mais eficiente no ecossistema Python:
+- **Python**: Linguagem principal do projeto.
 - **MediaPipe**: Extração robusta de landmarks de mão.
 - **Scikit-Learn (Random Forest)**: Nosso motor de classificação inteligente.
 - **OpenCV**: Gerenciamento de câmeras e UI de vídeo.
@@ -52,7 +51,7 @@ A integração final que roda nativamente na webcam.
 
 ## 🔬 Laboratório Experimental (Notebooks)
 
-Além do sistema principal, o repositório conta com implementações exploratórias de tecnologias estado-da-arte:
+Além do sistema principal, o repositório conta com implementações exploratórias usando Jupyter Notebook:
 
 - **Classificação com TIMM** (`timm_classification.ipynb`): Uso de arquiteturas MobileNetV3 para classificação de imagens.
 - **Detecção com YOLOS** (`yolos_detection.ipynb`): Objetos detectados via Transformers do Hugging Face.
@@ -64,7 +63,7 @@ Além do sistema principal, o repositório conta com implementações explorató
 ## ⚙️ Configuração e Execução
 
 ### Pré-requisitos e Instalação
-Utilizamos o **uv** para gerenciar o ambiente com máxima agilidade.
+Foi utilizado o **uv** para gerenciar o ambiente com máxima agilidade.
 ```powershell
 # Sincronizar o ambiente e dependências
 uv sync
@@ -82,6 +81,6 @@ uv sync
 - `record_gesture_data.py`: Gerador de dataset.
 - `train_gesture_classifier.py`: Script de aprendizado de máquina.
 - `gesture_recognition_script.py`: Script de inferência personalizada.
-- `gesture_data.csv`: Sua base de dados de landmarks.
+- `gesture_data.csv`: Base de dados de landmarks.
 - `gesture_model.pkl`: O modelo treinado.
 - `pyproject.toml`: Configurações de dependências.
